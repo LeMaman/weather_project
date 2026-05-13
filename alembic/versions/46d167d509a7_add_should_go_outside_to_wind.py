@@ -40,8 +40,9 @@ def upgrade():
     op.alter_column(
         "wind",
         "should_go_outside",
+        existing_type=sa.Boolean(),
         nullable=False,
-        server_default=sa.text("true")
+        server_default=sa.text("1")
     )
 
 
